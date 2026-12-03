@@ -57,8 +57,8 @@ Computed 20+ dynamic ratios organized across 5 financial pillars:
 ```text
 Tata-Steel-Financial-Ratio-Dashboard/
 ├── README.md
-├── Tata_Steel_Financial_Dashboard.pbix      # Interactive Power BI report
-├── Tata_Steel_Financial_Model.xlsx          # Excel ratio model & raw Screener export
+├── Tata_Steel_Dashboard.pbix      # Interactive Power BI report
+├── Tata_Steel_Financial.xlsx          # Excel ratio model & raw Screener export
 └── screenshots/
     ├── executive_summary.png                # Page 1 preview
     └── financial_statements.png             # Page 2 preview
