@@ -9,12 +9,12 @@ An end-to-end financial analytics and business intelligence project built using 
 ### Page 1: Executive Summary
 > High-level KPI scorecards, 10-year profitability & deleveraging trends, working capital dynamics, live market price with a custom refresh-timestamp tooltip, and analyst commentary.
 
-![Executive Summary](screenshots/executive_summary.png)
+![Executive Summary](Screenshot/executive_summary.png)
 
 ### Page 2: Comprehensive Financial & Ratio Matrix (10Y)
 > Standardized 10-year Consolidated Profit & Loss and Balance Sheet statements paired with long-term revenue, net profit, OPM, and ROCE trajectories.
 
-![Financial Statements](screenshots/financial_statements.png)
+![Financial Statements](Screenshot/financial_statements.png)
 
 ---
 
