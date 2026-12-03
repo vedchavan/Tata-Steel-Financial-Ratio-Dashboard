@@ -58,17 +58,17 @@ Computed 20+ dynamic ratios organized across 5 financial pillars:
 Tata-Steel-Financial-Ratio-Dashboard/
 ├── README.md
 ├── Tata_Steel_Dashboard.pbix      # Interactive Power BI report
-├── Tata_Steel_Financial.xlsx          # Excel ratio model & raw Screener export
+├── Tata_Steel_Financial.xlsx        # Excel ratio model & raw Screener export
 └── screenshots/
-    ├── executive_summary.png                # Page 1 preview
-    └── financial_statements.png             # Page 2 preview
+    ├── executive_summary.png        # Page 1 preview
+    └── financial_statements.png     # Page 2 preview
 ```
 
 ---
 
 ## 🚀 How to Use
 1. Clone or download this repository.
-2. Open `Tata_Steel_Financial_Dashboard.pbix` in **Power BI Desktop**.
+2. Open `Tata_Steel_Dashboard.pbix` in **Power BI Desktop**.
 3. Use the **Select Year** slicer on *Executive Summary* to inspect KPIs for any year (`2017`–`2026`).
 4. Hover over **Current Price** to view the last data refresh timestamp.
 5. Click **Refresh** in Power BI Desktop to pull the latest market price from the live web source.
